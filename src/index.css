@@ -11,3 +11,89 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 1rem 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Brand styling */
+.brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: darkorange;
+}
+
+/* Navigation container */
+.navLinks {
+  display: flex;
+  align-items: center;
+}
+
+/* Navigation links */
+.topNav {
+  margin-left: 2rem;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  color: #333;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 4px;
+  position: relative;
+}
+
+.topNav:hover,
+.topNav:focus {
+  color: #0077cc;
+}
+
+.topNav::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #0077cc;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s ease;
+}
+
+.topNav:hover::after,
+.topNav:focus::after {
+  width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 5%;
+  }
+
+  .navLinks {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
+
+  .topNav {
+    margin: 0.5rem 0;
+  }
+
+  .brand {
+    font-size: 1.5rem;
+  }
+}
+
+
+
